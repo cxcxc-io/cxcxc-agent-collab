@@ -1,6 +1,5 @@
 name: 開卡給組員
 description: 請組員的 agent 做一件事。一張卡只寫一件事。
-title: "請寫成一句話，例如：寫 Dockerfile，把網站包成映像檔"
 body:
   - type: input
     id: to
